@@ -1,11 +1,19 @@
 # What is DictObject?
 DictObject is a class within gamelocker which converts a python dictionary into a object.
 
-### Example:
+## How It Works
+### To Call DictObject Directly:
+   > gamelocker.DictObject(dictionary)
+
+### To Convert A Dictionary To A Object From Within Another gamelocker Class:
+   > api = gamelocker.Vainglory(vg_api_key) # Create the instance of the class<br>
+   > data = api.dict_to_object(dictionary) # Convert a dictionary to a object
+
+## Example:
 The DictObject class would turn the following dictionary into an object:
 > {"id": "123456789", "name": "ClarkthyLord", "region": "na", "titles": ["developer", "creator"], "extra": {"likes": "vainglory", "dislikes": "pain"}}
 
-### Uses
+## Uses
 Tired of having to type ["key_name"] every time you want to retrieve data from a dictionary?<br>Then the DictObject class is perfect for you! Turning that dictionary into an object can save you the trouble of typing the [""]
 
 ### Retrieving A Simple Value
@@ -29,5 +37,5 @@ Tired of having to type ["key_name"] every time you want to retrieve data from a
 * After
    > data.extra["likes"]
 
-### Notice
+## Notice
 <b>DictObject is still in testing; use at your own risk!</b>
