@@ -1,4 +1,4 @@
-### What is Vainglory?
+# What is Vainglory?
 Apart from being an actual game Vainglory is a class in the gamelocker module. This class allows easy and simple retrieval of data from Mad Glory's gamelocker.
 
 ### About
