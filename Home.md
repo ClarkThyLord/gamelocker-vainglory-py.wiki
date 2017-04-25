@@ -8,7 +8,7 @@ Making it easy and simple to retrieve data from gamelocker!
 madglory-ezl is focusing on the Vainglory part of gamelocker as of the moment. As new titles arise in gamelocker madglory-ezl will also expand.
 
 ### Install With pip
-We're on the python package index!<br>Install the wrapper and all it's dependencies with the following command:
+We're on the python package index!<br>Install our wrapper and all it's dependencies with the following command:
 > pip install madglory-ezl
 
 ### Notice
