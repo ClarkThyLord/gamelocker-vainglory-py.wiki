@@ -1,9 +1,8 @@
 # Welcome to the madglory-ezl wiki!
 
 ### What is madglory-ezl?
-Making it easy and simple to retrieve data from gamelocker!<br>
 madglory-ezl is a python3 wrapper for Mad Glory's gamelocker.
-
+Making it easy and simple to retrieve data from gamelocker!<br>
 
 ### About
 madglory-ezl is focusing on the Vainglory part of gamelocker as of the moment. As new titles arise in gamelocker madglory-ezl will also expand.
