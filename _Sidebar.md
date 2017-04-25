@@ -8,3 +8,4 @@
       * [matches](https://github.com/ClarkThyLord/madglory-ezl/wiki/matches)
       * [telemetry](https://github.com/ClarkThyLord/madglory-ezl/wiki/telemetry)
       * [samples](https://github.com/ClarkThyLord/madglory-ezl/wiki/samples)
+   * [DictObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/DictObject)
