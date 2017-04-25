@@ -1,4 +1,4 @@
-# gamelocker
+# What is gamelocker?
 
 Composed of classes which allow easy and simple retrieval of data from Mad Glory's gamelocker.
 
