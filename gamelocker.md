@@ -1,5 +1,5 @@
 # What is gamelocker?
-A module composed of classes which allow easy and simple retrieval of data from Mad Glory's gamelocker.
+A module composed of classes allowing easy and simple retrieval of data from Mad Glory's gamelocker.
 
 ## Uses
 gamelocker is composed of multiple classes that make retrieving data from each title easy and simple
