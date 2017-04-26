@@ -3,39 +3,56 @@ DictObject is a class within gamelocker which converts a python dictionary into 
 
 ## How It Works
 ### To Call DictObject Directly:
-   > gamelocker.DictObject(dictionary)
+```python
+   >>> gamelocker.DictObject(dictionary)
+```
 
 ### To Convert A Dictionary To A Object From Within Another gamelocker Class:
-   > api = gamelocker.Vainglory(vg_api_key) # Create the instance of the class<br>
-   > data = api.dict_to_object(dictionary) # Convert a dictionary to a object
+```python
+   >>> api = gamelocker.Vainglory(vg_api_key) # Create the instance of the class<br>
+   >>> data = api.dict_to_object(dictionary) # Convert a dictionary to a object
+```
 
 ## Example:
 The DictObject class would turn the following dictionary into an object:
-> {"id": "123456789", "name": "ClarkthyLord", "region": "na", "titles": ["developer", "creator"], "extra": {"likes": "vainglory", "dislikes": "pain"}}
+```python
+   >>> {"id": "123456789", "name": "ClarkthyLord", "region": "na", "titles": ["developer", "creator"], "extra": {"likes": "vainglory", "dislikes": "pain"}}
+```
 
 ## Uses
 Tired of having to type ["key_name"] every time you want to retrieve data from a dictionary?<br>Then the DictObject class is perfect for you! Turning that dictionary into an object can save you the trouble of typing the [""]
 
 ### Retrieving A Simple Value
 * Before
-   > data["name"]
-
+```python
+   >>> data["name"]
+```
 * After
-   > data.name
+```python
+   >>> data.name
+```
 
 ### Retrieving A Value From A List
 * Before
-   > data["titles"][1]
+```python
+   >>> data["titles"][1]
+```
 
 * After
-   > data.titles[1]
+```python
+   >>> data.titles[1]
+```
 
 ### Retrieving A Value From A Dictionary
 * Before
-   > data["extra"]["likes"]
+```python
+   >>> data["extra"]["likes"]
+```
 
 * After
-   > data.extra["likes"]
+```python
+   >>> data.extra["likes"]
+```
 
 ## Notice
 <b>DictObject is still in testing; use at your own risk!</b>
