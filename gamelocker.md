@@ -17,4 +17,4 @@ The following is a example on how to retrieve data of a player with just three l
    >>> api = gamelocker.Vainglory(api_key)
    >>> data = api.player(player_id)
 ```
-Retrieving player data with an id is one of many functions in the Vainglory class pleases look [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/Vainglory) for a more detailed look.
+Retrieving player data with an id is one of many functions in the Vainglory class pleases look [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/Vainglory) for a more detailed view.
