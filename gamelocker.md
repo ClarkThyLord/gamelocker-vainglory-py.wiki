@@ -18,3 +18,21 @@ The following is a example on how to retrieve data of a player with just three l
    >>> data = api.player(player_id)
 ```
 Retrieving player data with an id is one of many functions in the Vainglory class pleases look [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/Vainglory) for a more detailed view.
+
+## DictObject
+Turning dictionaries into objects!<br>
+The following two examples show how to turn a dictionary into a object.
+1. By calling on the class directly
+```python
+   >>> import gamelocker
+   >>> dictionary = {"id"="123456789", "name"="ClarkthyLord"}
+   >>> object = gamelocker.DictObject(dictionary)
+```
+2. By calling on a function inside most gamelocker classes
+```python
+   >>> import gamelocker
+   >>> api = gamelocker.Vainglory(api_key)
+   >>> dictionary = {"id"="123456789", "name"="ClarkthyLord"}
+   >>> dict_object = api.dict_to_object(dictionary)
+```
+Converting dictionaries into objects can make work more efficient but can also lead to unwanted results! Please look [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/DictObject) for a more detailed view.
