@@ -6,8 +6,8 @@ gamelocker is composed of multiple classes that make retrieving data from each t
 
 ### Classes
 List of classes inside of gamelocker:
-* [Vainglory](https://github.com/ClarkThyLord/madglory-ezl/wiki/Vainglory)
-* [DictObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/DictObject)
+* [Vainglory](https://github.com/ClarkThyLord/madglory-ezl/wiki/gamelocker#vainglory)
+* [DictObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/gamelocker#dictobject)
 
 ## Vainglory
 Retrieving data from the Vainglory title is made easy and simple with our wrapper. Inside of gamelocker you'll find the Vainglory class which makes all this possible.<br>
