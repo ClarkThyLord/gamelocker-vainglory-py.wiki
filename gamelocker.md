@@ -14,7 +14,7 @@ List of classes inside of gamelocker:
 * [Vainglory](https://github.com/ClarkThyLord/madglory-ezl/wiki/gamelocker#vainglory)
 * [DictObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/gamelocker#dictobject)
 
-## Vainglory
+## [Vainglory](https://github.com/ClarkThyLord/madglory-ezl/wiki/Vainglory)
 Retrieving data from the Vainglory title is made easy and simple with our wrapper. Inside of gamelocker you'll find the Vainglory class which makes all this possible.<br>
 The following is a example on how to retrieve data of a player with just three lines of code!
 ```python
@@ -24,7 +24,7 @@ The following is a example on how to retrieve data of a player with just three l
 ```
 Retrieving player data with an id is one of many functions in the Vainglory class pleases look [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/Vainglory) for a more detailed view.
 
-## DictObject
+## [DictObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/DictObject)
 Turning dictionaries into objects!<br>
 The following two examples show how to turn a dictionary into a object.
 1. By calling on the class directly
