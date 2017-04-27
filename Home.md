@@ -7,7 +7,7 @@ Making it easy and simple to retrieve data from gamelocker!
 ### About
 madglory-ezl is focusing on the Vainglory part of gamelocker as of the moment. As new titles arise in gamelocker madglory-ezl will also expand.
 
-### Gamelocker Wrapper
+### [Gamelocker Wrapper](https://github.com/ClarkThyLord/madglory-ezl/wiki/gamelocker)
 The gamelocker wrapper makes retrieving data, from titles like [Vainglory](http://www.vainglorygame.com/), easy and simple!<br>Look at the gamelocker class [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/gamelocker).
 
 
