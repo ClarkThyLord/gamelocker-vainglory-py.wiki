@@ -1,4 +1,4 @@
-# What is the player function?
+# What is the players function?
 The players function allows for easy and simple retrieval of multiple players Vainglory history with their in-game name.
 
 ## Usage:
