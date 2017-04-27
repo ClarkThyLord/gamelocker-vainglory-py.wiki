@@ -25,7 +25,7 @@ The player's region. Reference: https://developer.vainglorygame.com/docs#regions
 **Options:** *True*, *False*<br>
 If data should be returned as an object.
 
-### Examples
+## Examples:
 Getting player's history with player_id:
 ```python
    >>> import gamelocker
