@@ -9,5 +9,4 @@
       * [telemetry](https://github.com/ClarkThyLord/madglory-ezl/wiki/telemetry)
       * [samples](https://github.com/ClarkThyLord/madglory-ezl/wiki/samples)
       * [dict_to_object](https://github.com/ClarkThyLord/madglory-ezl/wiki/dict_to_object)
-
    * [DictObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/DictObject)
