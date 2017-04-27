@@ -6,7 +6,7 @@ The player function requires one parameter and has two optional parameters.
 
 * [player_id](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#player_id)
 * [region](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#region)
-* [tobject](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#toObject)
+* [toObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#toobject)
 
 ### Parameters:
 * ### player_id
