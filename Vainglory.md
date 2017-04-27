@@ -19,7 +19,7 @@ List of functions inside Vainglory:
 The Vainglory class makes it easy and simple to retrieve the following data from Mad Glory's gamelocker.
 
 ### [player](https://github.com/ClarkThyLord/madglory-ezl/wiki/player)
-The player function allow for easy and simple retrieval of a player's Vainglory history.
+The player function allow for easy and simple retrieval of a player's Vainglory history.<br>
 Example of usage:
 
 ```python
@@ -32,7 +32,7 @@ Example of usage:
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/player).
 
 ### [players](https://github.com/ClarkThyLord/madglory-ezl/wiki/players)
-The players function allows for easy and simple retrieval of multiple players Vainglory history.
+The players function allows for easy and simple retrieval of multiple players Vainglory history.<br>
 Example of usage:
 
 ```python
@@ -46,7 +46,7 @@ For a more detailed view please visit [here](https://github.com/ClarkThyLord/mad
 
 
 ### [match](https://github.com/ClarkThyLord/madglory-ezl/wiki/match)
-The match function allows easy and simple retrieval of a Vainglory match.
+The match function allows easy and simple retrieval of a Vainglory match.<br>
 Example of usage:
 
 ```python
@@ -60,7 +60,7 @@ For a more detailed view please visit [here](https://github.com/ClarkThyLord/mad
 
 
 ### [matches](https://github.com/ClarkThyLord/madglory-ezl/wiki/matches)
-The matches function allow for easy and simple retrieval of multiple Vainglory matches.
+The matches function allow for easy and simple retrieval of multiple Vainglory matches.<br>
 Example of usage:
 
 ```python
@@ -74,7 +74,7 @@ For a more detailed view please visit [here](https://github.com/ClarkThyLord/mad
 
 
 ### [telemetry](https://github.com/ClarkThyLord/madglory-ezl/wiki/telemetry)
-The telemetry function allow for easy and simple retrieval of a matches telemetry data.
+The telemetry function allow for easy and simple retrieval of a matches telemetry data.<br>
 Example of usage:
 
 ```python
@@ -88,7 +88,7 @@ For a more detailed view please visit [here](https://github.com/ClarkThyLord/mad
 
 
 ### [samples](https://github.com/ClarkThyLord/madglory-ezl/wiki/samples)
-The samples function allow for easy and simple retrieval of random Vainglory matches.
+The samples function allow for easy and simple retrieval of random Vainglory matches.<br>
 Example of usage:
 
 ```python
@@ -103,7 +103,7 @@ For a more detailed view please visit [here](https://github.com/ClarkThyLord/mad
 
 ## Extra Functions
 ### [dict_to_object](https://github.com/ClarkThyLord/madglory-ezl/wiki/dict_to_object)
-The dict_to_object function allows for dictionaries to be easily converted to objects.
+The dict_to_object function allows for dictionaries to be easily converted to objects.<br>
 Example of usage:
 
 ```python
