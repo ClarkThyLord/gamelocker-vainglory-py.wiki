@@ -9,24 +9,24 @@ The players function requires one parameter and has two optional parameters.
 * [region](#region)
 * [toObject](#toobject)
 
-### Parameters:
-* args
+## Parameters:
+* ### args
 
 Args to filter with. Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
 
-* region
+* ### region
 
 **Default:** *"na"*<br>
 **Options:** *"na"*, *"eu"*, *"sg"*, *"ea"*, *"sa"*<br>
-The player's region. Reference: https://developer.vainglorygame.com/docs#regions
+The players region. Reference: https://developer.vainglorygame.com/docs#regions
 
-* toObject
+* ### toObject
 
 **Default:** *False*<br>
 **Options:** *True*, *False*<br>
 If data should be returned as an object.
 
-### Examples
+## Examples
 Getting players history with args:
 ```python
    >>> import gamelocker
@@ -39,8 +39,8 @@ Getting players history from a specific region:
 ```python
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
-   >>> player_id = "99b050b8-cd6b-11e5-b233-06eb725f8a76"  # Reference: https://developer.vainglorygame.com/docs#get-a-single-player
-   >>> data = gamelocker.player(player_id, "eu")
+   >>> args = {'filter[playerNames]': 'ClarkthyLord,AmethystCrow,BryceHi'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
+   >>> data = gamelocker.players(args, "eu")
 ```
 
 Getting players history as an object:
@@ -50,6 +50,7 @@ Getting players history as an object:
    >>> args = {'filter[playerNames]': 'ClarkthyLord,AmethystCrow,BryceHi'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
    >>> data = gamelocker.players(args, toObject=True)
 ```
+
 ## Data Samples
 How data is received & given:
 
