@@ -4,18 +4,22 @@ The player function allows for easy and simple retrieval of a player's Vainglory
 ## Usage:
 The player function requires one parameter and has two optional parameters.
 
+* [player_id](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#player_id)
+* [region](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#region)
+* [toObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#toObject)
+
 ### Parameters:
-* player_id
+* ### player_id
 
 The player's id. Reference: https://developer.vainglorygame.com/docs#get-a-single-player
 
-* region
+* ### region
 
 **Default:** *"na"*<br>
 **Options:** *"na"*, *"eu"*, *"sg"*, *"ea"*, *"sa"*<br>
 The player's region. Reference: https://developer.vainglorygame.com/docs#regions
 
-* toObject
+* ### toObject
 
 **Default:** *False*<br>
 **Options:** *True*, *False*<br>
