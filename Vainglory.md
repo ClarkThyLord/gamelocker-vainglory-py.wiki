@@ -19,7 +19,7 @@ List of functions inside Vainglory:
 The Vainglory class makes it easy and simple to retrieve the following data from Mad Glory's gamelocker.
 
 ### [player](https://github.com/ClarkThyLord/madglory-ezl/wiki/player)
-The player function allow for easy and simple retrieval of a player's Vainglory history.<br>
+The player function allows for easy and simple retrieval of a player's Vainglory history.<br>
 Example of usage:
 
 ```python
@@ -60,7 +60,7 @@ For a more detailed view please visit [here](https://github.com/ClarkThyLord/mad
 
 
 ### [matches](https://github.com/ClarkThyLord/madglory-ezl/wiki/matches)
-The matches function allow for easy and simple retrieval of multiple Vainglory matches.<br>
+The matches function allows for easy and simple retrieval of multiple Vainglory matches.<br>
 Example of usage:
 
 ```python
@@ -74,7 +74,7 @@ For a more detailed view please visit [here](https://github.com/ClarkThyLord/mad
 
 
 ### [telemetry](https://github.com/ClarkThyLord/madglory-ezl/wiki/telemetry)
-The telemetry function allow for easy and simple retrieval of a matches telemetry data.<br>
+The telemetry function allows for easy and simple retrieval of a matches telemetry data.<br>
 Example of usage:
 
 ```python
@@ -88,7 +88,7 @@ For a more detailed view please visit [here](https://github.com/ClarkThyLord/mad
 
 
 ### [samples](https://github.com/ClarkThyLord/madglory-ezl/wiki/samples)
-The samples function allow for easy and simple retrieval of random Vainglory matches.<br>
+The samples function allows for easy and simple retrieval of random Vainglory matches.<br>
 Example of usage:
 
 ```python
