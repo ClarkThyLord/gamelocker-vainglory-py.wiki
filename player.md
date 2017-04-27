@@ -1,6 +1,6 @@
 # What is the player function?
 The player function allows for easy and simple retrieval of a player's Vainglory history with their id.
-Example of usage:
+
 ## Usage:
 The player function requires one parameter and has two optional parameters.
 
