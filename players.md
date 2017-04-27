@@ -1,2 +1,62 @@
-# What is the players function?
-A function within Vainglory used to retrieve multiple player's Vainglory data.
+# What is the player function?
+The players function allows for easy and simple retrieval of multiple players Vainglory history with their in-game name.
+
+## Usage:
+The players function requires one parameter and has two optional parameters.
+
+**List of Parameters**
+* [args](#args)
+* [region](#region)
+* [toObject](#toobject)
+
+### Parameters:
+* args
+
+Args to filter with. Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
+
+* region
+
+**Default:** *"na"*<br>
+**Options:** *"na"*, *"eu"*, *"sg"*, *"ea"*, *"sa"*<br>
+The player's region. Reference: https://developer.vainglorygame.com/docs#regions
+
+* toObject
+
+**Default:** *False*<br>
+**Options:** *True*, *False*<br>
+If data should be returned as an object.
+
+### Examples
+Getting players history with args:
+```python
+   >>> import gamelocker
+   >>> api = gamelocker.Vainglory(api_key)
+   >>> args = {'filter[playerNames]': 'ClarkthyLord,AmethystCrow,BryceHi'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
+   >>> data = gamelocker.players(args)
+```
+
+Getting players history from a specific region:
+```python
+   >>> import gamelocker
+   >>> api = gamelocker.Vainglory(api_key)
+   >>> player_id = "99b050b8-cd6b-11e5-b233-06eb725f8a76"  # Reference: https://developer.vainglorygame.com/docs#get-a-single-player
+   >>> data = gamelocker.player(player_id, "eu")
+```
+
+Getting players history as an object:
+```python
+   >>> import gamelocker
+   >>> api = gamelocker.Vainglory(api_key)
+   >>> args = {'filter[playerNames]': 'ClarkthyLord,AmethystCrow,BryceHi'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
+   >>> data = gamelocker.players(args, toObject=True)
+```
+## Data Samples
+How data is received & given:
+
+### Before Wrapper
+This is the JSON we get and process from gamelocker:
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/players_before.json)
+
+### After Wrapper
+This is the dictionary you get from calling on players:
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/players_after.json)
