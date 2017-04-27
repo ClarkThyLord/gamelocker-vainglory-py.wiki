@@ -5,9 +5,9 @@ The player function allows for easy and simple retrieval of a player's Vainglory
 The player function requires one parameter and has two optional parameters.
 
 **List of Parameters:**
-* [player_id](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#player_id)
-* [region](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#region)
-* [toObject](https://github.com/ClarkThyLord/madglory-ezl/wiki/player#toobject)
+* [player_id](#player_id)
+* [region](#region)
+* [toObject](#toobject)
 
 ### Parameters:
 * ### player_id
