@@ -2,7 +2,12 @@
 A module composed of classes allowing easy and simple retrieval of data from Mad Glory's gamelocker.
 
 ## Uses
-gamelocker is composed of multiple classes that make retrieving data from each title easy and simple.
+gamelocker is composed of multiple classes that make retrieving data from each title easy and simple.<br>
+Import gamelocker:
+
+```python
+   >>> import gamelocker
+```
 
 ### Classes
 List of classes inside of gamelocker:
