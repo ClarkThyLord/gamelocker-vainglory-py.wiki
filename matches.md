@@ -1,5 +1,5 @@
 # What is the matches function?
-The matches function allows for easy and simple retrieval of a matches in Vainglory with that matches's id.
+The matches function allows for easy and simple retrieval of a matches in Vainglory with args to filter.
 
 ## Usage:
 The matches function requires one parameter and has two optional parameters.
