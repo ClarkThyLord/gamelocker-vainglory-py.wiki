@@ -4,7 +4,7 @@ The players function allows for easy and simple retrieval of multiple players Va
 ## Usage:
 The players function requires one parameter and has two optional parameters.
 
-**List of Parameters**
+**List of Parameters:**
 * [args](#args)
 * [region](#region)
 * [toObject](#toobject)
