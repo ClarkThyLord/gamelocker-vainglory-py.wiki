@@ -15,9 +15,12 @@ DictObject is a class within gamelocker which converts a python dictionary into 
 ```
 
 ## Example:
-The DictObject class would turn the following dictionary into an object:
+The dict_to_object class would turn the following dictionary into an object:
 ```python
-   >>> {"id": "123456789", "name": "ClarkthyLord", "region": "na", "titles": ["developer", "creator"], "extra": {"likes": "vainglory", "dislikes": "pain"}}
+   >>> import gamelocker
+   >>> api = gamelocker.Vainglory(api_key)
+   >>> dictionary = {"id": "123456789", "name": "ClarkthyLord", "region": "na", "titles": ["developer", "creator"], "extra": {"likes": "vainglory", "dislikes": "pain"}}
+   >>> data = api.dict_to_object(dictionary)
 ```
 
 ## Uses
