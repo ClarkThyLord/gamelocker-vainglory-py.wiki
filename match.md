@@ -4,7 +4,7 @@ The match function allows for easy and simple retrieval of a match in Vainglory 
 ## Usage:
 The match function requires one parameter and has two optional parameters.
 
-**List of Parameters**
+**List of Parameters:**
 * [match_id](#match_id)
 * [region](#region)
 * [toObject](#toobject)
