@@ -80,8 +80,8 @@ Example of usage:
 ```python
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
-   >>> link = "https://gl-prod-us-east-1.s3.amazonaws.com/assets/semc-vainglory/na/2017/04/24/03/56/0d49a1f0-28a2-11e7-8720-0242ac11000a-telemetry.json"
-   >>> data = gamelocker.telemetry(link)
+   >>> url = "https://gl-prod-us-east-1.s3.amazonaws.com/assets/semc-vainglory/na/2017/04/24/03/56/0d49a1f0-28a2-11e7-8720-0242ac11000a-telemetry.json"
+   >>> data = gamelocker.telemetry(url)
 ```
 
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/telemetry).
