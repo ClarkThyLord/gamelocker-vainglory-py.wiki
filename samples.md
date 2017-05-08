@@ -18,7 +18,7 @@ Getting samples data with args:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {"page[limit]": 50, "sort": "-createdAt"}  # Reference: https://developer.vainglorygame.com/docs#samples
-   >>> data = gamelocker.samples(args)
+   >>> data = api.samples(args)
 ```
 
 ## Data Samples
