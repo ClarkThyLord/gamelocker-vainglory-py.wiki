@@ -32,7 +32,7 @@ Getting matches data with args:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {'filter[createdAt-start]': '2017-01-22T00:00:00Z', 'page[limit]': '50', 'filter[playerNames]': 'ClarkthyLord', 'sort': '-createdAt'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-matches
-   >>> data = gamelocker.matches(args)
+   >>> data = api.matches(args)
 ```
 
 Getting matches data from a specific region:
@@ -40,7 +40,7 @@ Getting matches data from a specific region:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {'filter[createdAt-start]': '2017-01-22T00:00:00Z', 'page[limit]': '50', 'filter[playerNames]': 'ClarkthyLord', 'sort': '-createdAt'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-matches
-   >>> data = gamelocker.matches(args, "eu")
+   >>> data = api.matches(args, "eu")
 ```
 
 Getting matches data as an object:
@@ -48,7 +48,7 @@ Getting matches data as an object:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {'filter[createdAt-start]': '2017-01-22T00:00:00Z', 'page[limit]': '50', 'filter[playerNames]': 'ClarkthyLord', 'sort': '-createdAt'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-matches
-   >>> data = gamelocker.matches(args, toObject=True)
+   >>> data = api.matches(args, toObject=True)
 ```
 
 ## Data Samples
