@@ -32,7 +32,7 @@ Getting players history with args:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {'filter[playerNames]': 'ClarkthyLord,AmethystCrow,BryceHi'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
-   >>> data = gamelocker.players(args)
+   >>> data = api.players(args)
 ```
 
 Getting players history from a specific region:
@@ -40,7 +40,7 @@ Getting players history from a specific region:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {'filter[playerNames]': 'ClarkthyLord,AmethystCrow,BryceHi'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
-   >>> data = gamelocker.players(args, "eu")
+   >>> data = api.players(args, "eu")
 ```
 
 Getting players history as an object:
@@ -48,7 +48,7 @@ Getting players history as an object:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {'filter[playerNames]': 'ClarkthyLord,AmethystCrow,BryceHi'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
-   >>> data = gamelocker.players(args, toObject=True)
+   >>> data = api.players(args, toObject=True)
 ```
 
 ## Data Samples
