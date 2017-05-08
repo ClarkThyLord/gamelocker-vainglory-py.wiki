@@ -18,7 +18,7 @@ Getting samples data with args:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> dictionary = {"id"="123456789", "name"="ClarkthyLord"}
-   >>> data = gamelocker.dict_to_object(dictionary)
+   >>> data = api.dict_to_object(dictionary)
 ```
 
 ## Uses
