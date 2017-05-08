@@ -32,7 +32,7 @@ Getting player's history with player_id:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> player_id = "99b050b8-cd6b-11e5-b233-06eb725f8a76"  # Reference: https://developer.vainglorygame.com/docs#get-a-single-player
-   >>> data = gamelocker.player(player_id)
+   >>> data = api.player(player_id)
 ```
 
 Getting player's history from a specific region:
@@ -40,7 +40,7 @@ Getting player's history from a specific region:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> player_id = "99b050b8-cd6b-11e5-b233-06eb725f8a76"  # Reference: https://developer.vainglorygame.com/docs#get-a-single-player
-   >>> data = gamelocker.player(player_id, "eu")
+   >>> data = api.player(player_id, "eu")
 ```
 
 Getting player's history as an object:
@@ -48,7 +48,7 @@ Getting player's history as an object:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> player_id = "99b050b8-cd6b-11e5-b233-06eb725f8a76"  # Reference: https://developer.vainglorygame.com/docs#get-a-single-player
-   >>> data = gamelocker.player(player_id, toObject=True)
+   >>> data = api.player(player_id, toObject=True)
 ```
 ## Data Samples
 How data is received & given:
