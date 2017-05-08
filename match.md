@@ -32,7 +32,7 @@ Getting match data with args:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> match_id = "dabda056-28a0-11e7-9456-063bc004098b" # Reference: https://developer.vainglorygame.com/docs#get-a-single-match
-   >>> data = gamelocker.match(match_id)
+   >>> data = api.match(match_id)
 ```
 
 Getting match data from a specific region:
@@ -40,7 +40,7 @@ Getting match data from a specific region:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> match_id = "dabda056-28a0-11e7-9456-063bc004098b" # Reference: https://developer.vainglorygame.com/docs#get-a-single-match
-   >>> data = gamelocker.match(match_id, "eu")
+   >>> data = api.match(match_id, "eu")
 ```
 
 Getting match data as an object:
@@ -48,7 +48,7 @@ Getting match data as an object:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> match_id = "dabda056-28a0-11e7-9456-063bc004098b" # Reference: https://developer.vainglorygame.com/docs#get-a-single-match
-   >>> data = gamelocker.match(match_id, toObject=True)
+   >>> data = api.match(match_id, toObject=True)
 ```
 
 ## Data Samples
