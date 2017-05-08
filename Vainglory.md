@@ -26,7 +26,7 @@ Example of usage:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> player_id = "99b050b8-cd6b-11e5-b233-06eb725f8a76"  # Reference: https://developer.vainglorygame.com/docs#get-a-single-player
-   >>> data = gamelocker.player(player_id)
+   >>> data = api.player(player_id)
 ```
 
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/player).
@@ -39,7 +39,7 @@ Example of usage:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {'filter[playerNames]': 'ClarkthyLord,AmethystCrow,BryceHi'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-players
-   >>> data = gamelocker.players(args)
+   >>> data = api.players(args)
 ```
 
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/players).
@@ -53,7 +53,7 @@ Example of usage:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> match_id = "dabda056-28a0-11e7-9456-063bc004098b" # Reference: https://developer.vainglorygame.com/docs#get-a-single-match
-   >>> data = gamelocker.match(match_id)
+   >>> data = api.match(match_id)
 ```
 
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/match).
@@ -67,7 +67,7 @@ Example of usage:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {'filter[createdAt-start]': '2017-01-22T00:00:00Z', 'page[limit]': '50', 'filter[playerNames]': 'ClarkthyLord', 'sort': '-createdAt'} # Reference: https://developer.vainglorygame.com/docs#get-a-collection-of-matches
-   >>> data = gamelocker.matches(args)
+   >>> data = api.matches(args)
 ```
 
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/matches).
@@ -81,7 +81,7 @@ Example of usage:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> url = "https://gl-prod-us-east-1.s3.amazonaws.com/assets/semc-vainglory/na/2017/04/24/03/56/0d49a1f0-28a2-11e7-8720-0242ac11000a-telemetry.json"
-   >>> data = gamelocker.telemetry(url)
+   >>> data = api.telemetry(url)
 ```
 
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/telemetry).
@@ -95,7 +95,7 @@ Example of usage:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> args = {"page[limit]": 50, "sort": "-createdAt"}  # Reference: https://developer.vainglorygame.com/docs#samples
-   >>> data = gamelocker.samples(args)
+   >>> data = api.samples(args)
 ```
 
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/samples).
@@ -110,7 +110,7 @@ Example of usage:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> dictionary = {"id"="123456789", "name"="ClarkthyLord"}
-   >>> data = gamelocker.dict_to_object(dictionary)
+   >>> data = api.dict_to_object(dictionary)
 ```
 
 For a more detailed view please visit [here](https://github.com/ClarkThyLord/madglory-ezl/wiki/dict_to_object).
