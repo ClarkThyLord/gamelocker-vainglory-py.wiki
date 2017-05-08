@@ -19,7 +19,7 @@ You can get a match's telemetry URL as follows:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> match_id = "dabda056-28a0-11e7-9456-063bc004098b" # Reference: https://developer.vainglorygame.com/docs#get-a-single-match
-   >>> data = gamelocker.match(match_id)
+   >>> data = api.match(match_id)
    >>> data["telemetry"]["URL"]
 ```
 Reference [here](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/match_after.json) for a detailed view of what and where data is in a match.
@@ -30,7 +30,7 @@ Getting telemetry data with url:
    >>> import gamelocker
    >>> api = gamelocker.Vainglory(api_key)
    >>> url = "https://gl-prod-us-east-1.s3.amazonaws.com/assets/semc-vainglory/na/2017/04/24/03/56/0d49a1f0-28a2-11e7-8720-0242ac11000a-telemetry.json"
-   >>> data = gamelocker.telemetry(url)
+   >>> data = api.telemetry(url)
 ```
 
 ## Data Samples
