@@ -38,7 +38,7 @@ How data is received & given:
 
 ### Before Wrapper
 This is the JSON we get and process from gamelocker:
-[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/telemetry.json)
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/data_examples/telemetry.json)
 
 ### After Wrapper
 This is the dictionary you get from calling on telemetry:
