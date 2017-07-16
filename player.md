@@ -50,13 +50,16 @@ Getting player's history as an object:
    >>> player_id = "99b050b8-cd6b-11e5-b233-06eb725f8a76"  # Reference: https://developer.vainglorygame.com/docs#get-a-single-player
    >>> data = api.player(player_id, toObject=True)
 ```
+### Example Code
+You can find example code [here](https://github.com/ClarkThyLord/madglory-ezl/blob/master/code_examples/fetchPlayer.py).
+
 ## Data Samples
 How data is received & given:
 
 ### Before Wrapper
 This is the JSON we get and process from gamelocker:
-[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/player_before.json)
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/data_examples/player_before.json)
 
 ### After Wrapper
 This is the dictionary you get from calling on player:
-[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/player_after.json)
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/data_examples/player_after.json)
