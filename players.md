@@ -56,8 +56,8 @@ How data is received & given:
 
 ### Before Wrapper
 This is the JSON we get and process from gamelocker:
-[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/players_before.json)
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/data_examples/players_before.json)
 
 ### After Wrapper
 This is the dictionary you get from calling on players:
-[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/players_after.json)
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/data_examples/players_after.json)
