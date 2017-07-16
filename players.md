@@ -51,6 +51,10 @@ Getting players history as an object:
    >>> data = api.players(args, toObject=True)
 ```
 
+### Example Code
+You can find example code [here](https://github.com/ClarkThyLord/madglory-ezl/blob/master/code_examples/fetchPlayers.py).
+
+
 ## Data Samples
 How data is received & given:
 
