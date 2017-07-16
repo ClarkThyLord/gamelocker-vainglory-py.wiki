@@ -51,13 +51,17 @@ Getting match data as an object:
    >>> data = api.match(match_id, toObject=True)
 ```
 
+###Example Code
+
+You can find example code [here](https://github.com/ClarkThyLord/madglory-ezl/blob/master/code_examples/fetchMatch.py).
+
 ## Data Samples
 How data is received & given:
 
 ### Before Wrapper
 This is the JSON we get and process from gamelocker:
-[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/match_before.json)
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/data_examples/match_before.json)
 
 ### After Wrapper
 This is the dictionary you get from calling on match:
-[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/examples/match_after.json)
+[open](https://github.com/ClarkThyLord/madglory-ezl/blob/master/data_examples/match_after.json)
