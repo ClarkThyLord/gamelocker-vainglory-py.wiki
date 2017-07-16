@@ -51,7 +51,7 @@ Getting match data as an object:
    >>> data = api.match(match_id, toObject=True)
 ```
 
-###Example Code
+### Example Code
 
 You can find example code [here](https://github.com/ClarkThyLord/madglory-ezl/blob/master/code_examples/fetchMatch.py).
 
